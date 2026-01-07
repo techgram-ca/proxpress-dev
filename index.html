@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProXPress Outdoor Solutions - Professional Snow Removal & Lawn Care Services</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#16a34a',secondary:'#1f2937'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="font-['Pacifico'] text-2xl text-primary">ProXPress</span>
+                    <span class="ml-2 text-lg font-semibold text-secondary">Outdoor Solutions</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                    <a href="#work" class="text-gray-700 hover:text-primary transition-colors">Our Work</a>
+					<a href="#testimonials" class="text-gray-700 hover:text-primary transition-colors">Our Work</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden p-2" id="mobile-menu-btn">
+                    <div class="w-6 h-6 flex items-center justify-center">
+                        <i class="ri-menu-line text-xl"></i>
+                    </div>
+                </button>
+            </div>
+        </div>
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-4 py-2 space-y-2 bg-white border-t">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-primary">Home</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-primary">Services</a>
+                <a href="#work" class="block py-2 text-gray-700 hover:text-primary">Our Work</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center" style="background-image: url('images/hero-img.jpg'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center text-white">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Fast. Reliable. Year-Round Outdoor Services.</h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Professional snow removal and lawn care services for residential and commercial properties. Your trusted partner for all seasons.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary hover:bg-green-600 text-white px-8 py-4 !rounded-button text-lg font-semibold transition-colors whitespace-nowrap"><a href="#contact">Contact Us</button></a>
+                    <button class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 !rounded-button text-lg font-semibold transition-colors flex items-center justify-center gap-2 whitespace-nowrap">
+                        <div class="w-5 h-5 flex items-center justify-center">
+                            <i class="ri-whatsapp-line"></i>
+                        </div>
+                        <a href="https://wa.me/13658892601?text=Hello%20ProXPress%20Outdoor%20Solutions!%20I%20would%20like%20to%20get%20a%20free%20quote%20for%20your%20services." target="_blank" rel="noopener">Chat on WhatsApp</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Our Professional Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">From winter snow removal to summer lawn care, we provide comprehensive outdoor maintenance solutions for your property year-round.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-snowy-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Snow Removal</h3>
+                    <p class="text-gray-600 mb-4">Professional snow plowing, salting, and ice management for residential driveways and commercial parking lots. 24/7 emergency service available.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-plant-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Lawn Care & Maintenance</h3>
+                    <p class="text-gray-600 mb-4">Regular mowing, edging, fertilization, and weed control to keep your lawn healthy and beautiful throughout the growing season.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-landscape-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Landscaping Design</h3>
+                    <p class="text-gray-600 mb-4">Custom landscape design and installation including garden beds, walkways, retaining walls, and outdoor living spaces.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-leaf-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Yard Cleanup</h3>
+                    <p class="text-gray-600 mb-4">Seasonal cleanup services including leaf removal, debris clearing, and property preparation for changing seasons.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-seedling-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Mulching Services</h3>
+                    <p class="text-gray-600 mb-4">Professional mulch installation and bed preparation to enhance your landscape's appearance and plant health.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+                <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-6">
+                    <div class="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-4">
+                        <i class="ri-tree-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-secondary mb-3">Tree & Shrub Care</h3>
+                    <p class="text-gray-600 mb-4">Expert pruning, trimming, and maintenance for trees and shrubs to promote healthy growth and aesthetic appeal.</p>
+                    <button class="text-primary hover:text-green-600 font-semibold whitespace-nowrap">Schedule Service →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Work Section -->
+    <section id="work" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Our Professional Work</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">See the quality and attention to detail that sets ProXPress apart. From pristine snow removal to beautiful landscape transformations.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/snow-removal.jpg" alt="Commercial Snow Removal" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Commercial Snow Removal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/lawn-care.jpg" alt="Lawn Care Transformation" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Lawn Care Transformation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/landscape-design.jpg" alt="Landscape Design" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Custom Landscape Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/yard-cleaning.jpg" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Seasonal Yard Cleanup</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/mulching.jpg" alt="Mulching Service" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Professional Mulching</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg">
+                        <img src="images/tree-care.jpg" alt="Tree Care" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-opacity duration-300 flex items-center justify-center">
+                            <span class="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">Tree & Shrub Care</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+	<!-- Testimonials Section -->
+<section id="testimonials" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-secondary mb-4">What Our Clients Say</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Don't just take our word for it. Here's what our satisfied customers have to say about ProXPress Outdoor Solutions.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white rounded-lg shadow-md p-6">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-4 italic">"ProXPress saved us during last winter's heavy snowstorms. They cleared our driveway and walkways within hours of each snowfall. Their reliability is unmatched – we never had to worry about getting stuck or slipping on ice."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+<span class="text-white font-semibold">SM</span>
+</div>
+<div>
+<h4 class="font-semibold text-secondary">Sarah Mitchell</h4>
+<p class="text-sm text-gray-500">Homeowner, Riverside</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-4 italic">"Outstanding lawn care service! Our grass has never looked better. The team is professional, punctual, and pays attention to every detail. The weekly maintenance keeps our property looking pristine year-round."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+<span class="text-white font-semibold">MJ</span>
+</div>
+<div>
+<h4 class="font-semibold text-secondary">Michael Johnson</h4>
+<p class="text-sm text-gray-500">Property Manager, Springfield</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-4 italic">"We hired ProXPress for a complete landscape redesign, and the results exceeded our expectations. From the initial design consultation to the final installation, everything was handled professionally and efficiently."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+<span class="text-white font-semibold">LD</span>
+</div>
+<div>
+<h4 class="font-semibold text-secondary">Linda Davis</h4>
+<p class="text-sm text-gray-500">Business Owner, Fairview</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-4 italic">"Excellent mulching and seasonal cleanup services. The crew arrived on time, worked efficiently, and left our property looking immaculate. Their attention to detail and fair pricing make them our go-to landscaping company."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+<span class="text-white font-semibold">RT</span>
+</div>
+<div>
+<h4 class="font-semibold text-secondary">Robert Thompson</h4>
+<p class="text-sm text-gray-500">Homeowner, Madison Heights</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-lg shadow-md p-6">
+<div class="flex items-center mb-4">
+<div class="flex text-yellow-400">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-star-fill"></i>
+</div>
+</div>
+</div>
+<p class="text-gray-600 mb-4 italic">"ProXPress provides exceptional tree and shrub care services. Their pruning work has dramatically improved the health and appearance of our mature trees. Professional, knowledgeable, and reasonably priced."</p>
+<div class="flex items-center">
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-3">
+<span class="text-white font-semibold">JW</span>
+</div>
+<div>
+<h4 class="font-semibold text-secondary">Jennifer Wilson</h4>
+<p class="text-sm text-gray-500">Facility Manager, Springfield</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-secondary mb-4">Get Your Free Quote Today</h2>
+                <p class="text-xl text-gray-600">Ready to transform your outdoor space? Contact us for professional service and competitive pricing.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="(555) 123-4567">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                        <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="your.email@example.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                        <div class="relative">
+                            <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-left text-sm bg-white flex justify-between items-center" id="service-selector">
+                                <span class="text-gray-500">Select a service</span>
+                                <div class="w-5 h-5 flex items-center justify-center">
+                                    <i class="ri-arrow-down-s-line"></i>
+                                </div>
+                            </button>
+                            <div class="absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-lg mt-1 shadow-lg hidden z-10" id="service-dropdown">
+                                <div class="py-1">
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="snow-removal">Snow Removal</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="lawn-care">Lawn Care & Maintenance</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="landscaping">Landscaping Design</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="yard-cleanup">Yard Cleanup</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="mulching">Mulching Services</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm" data-value="tree-care">Tree & Shrub Care</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Tell us about your project and any specific requirements..."></textarea>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button type="submit" class="flex-1 bg-primary hover:bg-green-600 text-white px-8 py-3 !rounded-button font-semibold transition-colors whitespace-nowrap">Get a Free Quote</button>
+                        <button type="button" class="flex-1 bg-green-600 hover:bg-green-700 text-white px-8 py-3 !rounded-button font-semibold transition-colors flex items-center justify-center gap-2 whitespace-nowrap">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-whatsapp-line"></i>
+                            </div>
+                            WhatsApp Chat
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <span class="font-['Pacifico'] text-2xl text-primary">ProXPress</span>
+                        <span class="ml-2 text-lg font-semibold">Outdoor Solutions</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Your trusted partner for professional snow removal and lawn care services. Fast, reliable, year-round outdoor solutions for residential and commercial properties.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-facebook-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-instagram-line text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-twitter-line text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                        <div class="w-8 h-8 flex items-center justify-center">
+                            <i class="ri-linkedin-fill text-xl hover:text-primary cursor-pointer transition-colors"></i>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#work" class="text-gray-300 hover:text-white transition-colors">Our Work</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Service Areas</h4>
+                    <p class="text-gray-300 mb-2">Serving:</p>
+                    <ul class="text-gray-300 space-y-1">
+                        <li>Barrie</li>
+                        <li>Brampton</li>
+                        <li>Newmarket</li>
+                        <li>Toronto</li>
+                        <li>& surrounding areas</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">&copy; 2026 ProXPress Outdoor Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-colors">
+            <div class="w-6 h-6 flex items-center justify-center">
+                <i class="ri-whatsapp-line text-2xl"></i>
+            </div>
+        </button>
+    </div>
+
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="service-selector-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceSelector = document.getElementById('service-selector');
+            const serviceDropdown = document.getElementById('service-dropdown');
+            const serviceOptions = serviceDropdown.querySelectorAll('[data-value]');
+
+            serviceSelector.addEventListener('click', function() {
+                serviceDropdown.classList.toggle('hidden');
+            });
+
+            serviceOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const value = this.getAttribute('data-value');
+                    const text = this.textContent;
+                    serviceSelector.querySelector('span').textContent = text;
+                    serviceDropdown.classList.add('hidden');
+                });
+            });
+
+            document.addEventListener('click', function(e) {
+                if (!serviceSelector.contains(e.target) && !serviceDropdown.contains(e.target)) {
+                    serviceDropdown.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
